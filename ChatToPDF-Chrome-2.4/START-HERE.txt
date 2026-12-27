@@ -1,0 +1,59 @@
+ChatToPDF 2.4 for Windows and Chrome
+
+You can keep dark mode enabled. Version 2.4 corrects shadows and solid
+wedges on diagram arrows and fixes the page breaks in long tables.
+Use Download PDF in the formatted preview to see repeated column headings.
+Re-export from the original chat to refresh a PDF made with an older version.
+
+Install or update
+
+1. Open chrome://extensions in your usual ChatGPT Chrome profile.
+   Turn off any previous version of ChatToPDF and close its preview tabs.
+2. Extract the ZIP into a new folder to keep your existing files safe.
+   For the Chrome-only ZIP, use Desktop\ChatToPDF\extension-2.4.
+   The full project ZIP already contains ChatToPDF\extension.
+3. Turn on Developer mode, click Load unpacked, and select the extracted
+   folder containing manifest.json, index.html, app.js and capture.js.
+   Keep that folder in place. Confirm version 2.4.0 in Chrome.
+4. In Details, allow site access for https://chatgpt.com if needed.
+   Refresh your original ChatGPT conversation with Ctrl+Shift+R.
+
+Export the conversation
+
+1. Wait for the last response to finish and expand any collapsed content
+   you want included. Click the green Convert chat to PDF button once.
+2. Leave this tab open while it scrolls through your messages and replies.
+   Click Stop on the green button to cancel. ChatToPDF returns to the
+   previous scroll position when it finishes reading the page.
+3. In the preview, check both message counts and the first and last replies.
+   Leave Your messages and Render diagrams on. Click Download PDF once
+   to save the entire selected conversation as one file on your computer.
+
+If ChatToPDF reports a missing answer
+
+- Choose Paste missing reply to keep the questions already found.
+  In the original chat, use Copy under the matching answer. Paste the
+  answer into the box. Repeat for any other gaps and choose Preview chat.
+  Verify the message counts, then choose Download PDF.
+- Choose Print original chat to open Chrome's print dialog on the original
+  conversation. Set Destination to Save as PDF. Check both ends in the
+  print preview. The browser can only print what the page has loaded.
+  This option is also under the arrow beside Download PDF for live chats.
+- For long or incomplete chats, choose Open file and select a ChatGPT
+  export ZIP or conversations JSON. Pick the conversation by its title.
+  The converter processes the file locally.
+- If a reply was still loading, you can also use Retry conversation.
+  A question-only PDF cannot supply the missing answer.
+- Only the selected conversation branch is included. Some protected
+  figures cannot be copied. Use Edit chat > Add image for a saved image.
+- If the button is missing, open the chat and use Chrome's Extensions
+  menu to activate ChatToPDF. In the preview, How to use > Check setup
+  tests the connection.
+
+Using the full project
+
+The supplied extension is ready to load. The portable app ChatToPDF.html
+also works offline for pasted text or files. For development, run npm ci
+and npm run dev from the project. After editing the source, run npm run
+build, reload ChatToPDF at chrome://extensions and refresh the chat tab.
+Chrome must point to the extension folder in the project you rebuilt.
